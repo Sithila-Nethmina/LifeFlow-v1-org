@@ -1,3 +1,5 @@
 /frontend/.next
 /.qodo
 .qodo
+config.bat
+node_modules
